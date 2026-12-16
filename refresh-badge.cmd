@@ -3,7 +3,7 @@ setlocal
 cd /d D:\Me\work\oOtudesOo
 
 set THM_USERNAME=oOtudesOo
-set THEME=rotate
+set THEME=rose
 set OUTPUT_PATH=assets/thm_badge.svg
 set PYTHON_BIN=python
 
