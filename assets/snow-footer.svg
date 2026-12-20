@@ -33,8 +33,6 @@
   <!-- vague avant -->
   <path fill="url(#fg)" d="M0,120 V64 C150,34 300,88 450,68 S750,38 900,64 V120 Z"/>
 
-  <text x="450" y="104" text-anchor="middle" font-size="12" fill="#fff" fill-opacity=".9" letter-spacing="4">STAY CURIOUS · KEEP HACKING</text>
-
   <!-- neige -->
   <circle class="s" cx="50"  r="1.5" fill-opacity=".5" style="animation-duration:11s;animation-delay:-3s"/>
   <circle class="s" cx="240" r="2"   fill-opacity=".5" style="animation-duration:12s;animation-delay:-8s"/>
