@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:ffa3ee,100:da92ed&section=header&text=oOtudesOo&fontSize=56&fontColor=ffffff" width="100%" alt="Header" />
+<img src="./assets/snow-header.svg" width="100%" alt="Header" />
 
 <h1 align="center">Hi there ;) 👋</h1>
 
@@ -70,4 +70,4 @@
   <sub>Made with 🩷</sub>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:da92ed,100:ffa3ee&section=footer" width="100%" alt="Footer" />
+<img src="./assets/snow-footer.svg" width="100%" alt="Footer" />
