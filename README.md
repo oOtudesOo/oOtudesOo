@@ -4,12 +4,11 @@
   <b>Cybersecurity student · Open source lover · Liquid Glass enjoyer</b>
 </p>
 
+<h3 align="center">About me</h3>
 
-### About me
-
-- 🔐 Learning cybersecurity through CTFs and labs
-- 📖 Building **LiquidBook**, an Android ebook reader with a Liquid Glass UI
-- 🐧 Open source all the way
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=DA92ED&center=true&vCenter=true&width=600&lines=🔐+Learning+cybersecurity+through+CTFs+and+labs;📖+Building+LiquidBook,+an+Android+ebook+reader;🐧+Open+source+all+the+way" alt="About me" />
+</p>
 
 ![Divider](https://profilekit.vercel.app/api/divider?width=900&height=30&style=gradient)
 
@@ -42,5 +41,10 @@
 </p>
 
 <p align="center">
-  <sub>Made with 🩷</sub>
+  <img src="https://hits.sh/github.com/oOtudesOo.svg?style=for-the-badge&label=views&color=da92ed&labelColor=171717" alt="Views" />
 </p>
+
+<p align="center">
+  <sub>Made with 🩷</sub
+</p>
+
